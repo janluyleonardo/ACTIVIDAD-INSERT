@@ -1,0 +1,18 @@
+body{
+    background: #AFC3CA;    
+}
+table{
+    background: #5D7CAD;
+    padding: 10px;
+    border: solid 3px #0D2A58;
+}
+td{
+    padding: 10px;
+}
+label{
+    color: azure;
+    font-family: verdana;
+    font-size: 20px;
+    font-weight: bold;
+}
+

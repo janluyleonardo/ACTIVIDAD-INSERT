@@ -1,0 +1,27 @@
+body{
+    background-image: URL("../IMG/fondo balon.jpg");  
+}
+div#Datos{
+    margin:auto;
+    margin-top:0px;
+    margin-bottom:0px;
+    width:850px;
+    height:675px;
+    background-color:#000;
+    text-align:center;
+    color:blue;
+    border-color: grey;
+    border-width: 10px;
+    border-style: dotted;
+    border-radius: 150px;
+    box-shadow: 10px;
+}
+div#titulo{
+    width: 99%;
+    color: blue;
+    background:rgba(0,0,0,0.5);
+    position: fixed;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
